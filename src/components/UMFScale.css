@@ -1,0 +1,39 @@
+  .umf-scale {
+  margin: 40px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.umf-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.umf-levels {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.umf-level {
+  flex: 1;
+  padding: 12px 16px;
+  border-radius: 6px;
+  background: #f2f4f7;
+  font-size: 14px;
+  font-weight: 500;
+  color: #444;
+  transition: all 0.3s ease;
+}
+
+.umf-level.active {
+  background: #0070f3;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0, 112, 243, 0.3);
+}

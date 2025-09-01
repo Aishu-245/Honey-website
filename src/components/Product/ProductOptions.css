@@ -1,0 +1,68 @@
+  .product-options {
+  margin: 1.5rem 0;
+}
+
+/* Section headings */
+.product-options h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+/* Size Selector */
+.size-options {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.size-btn {
+  padding: 0.4rem 0.8rem;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.size-btn:hover {
+  border-color: #004080;
+  color: #004080;
+}
+
+.size-btn.active {
+  background: #004080;
+  color: #fff;
+  border-color: #004080;
+}
+
+/* Purchase Type Selector */
+.purchase-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.purchase-btn {
+  padding: 0.6rem 1rem;
+  border: 1px solid #ccc;
+  background: #fafafa;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+
+.purchase-btn:hover {
+  border-color: #0073e6;
+  background: #f0f8ff;
+}
+
+.purchase-btn.active {
+  border-color: #0073e6;
+  background: #e6f3ff;
+  font-weight: 600;
+}

@@ -1,0 +1,103 @@
+ /* Header container */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 24px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  font-family: Arial, sans-serif;
+}
+
+/* Left button */
+.manuka-btn {
+  background-color: #f4b400;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-right: 16px;
+}
+
+/* Center navigation + logo */
+.nav-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px; /* spacing between nav and logo */
+  flex: 1; /* allow it to grow and center */
+}
+
+/* Navigation links */
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.nav-links a:hover {
+  color: #f4b400;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo img {
+  width: 50px;
+  height: auto;
+  margin-bottom: 4px;
+}
+
+.logo h1 {
+  font-size: 14px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.logo h2 {
+  font-size: 12px;
+  margin: 0;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* Right icons */
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.icon {
+  font-size: 18px;
+  cursor: pointer;
+  color: #333;
+}
+
+.cart {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -10px;
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 6px;
+  border-radius: 50%;
+}

@@ -1,0 +1,38 @@
+ .delivery-info {
+  margin: 40px 0;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.delivery-title {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  color: #333;
+}
+
+.delivery-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.delivery-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #555;
+}
+
+.delivery-item strong {
+  color: #111;
+}
+
+.delivery-icon {
+  width: 22px;
+  height: 22px;
+  color: #0070f3; 
+}

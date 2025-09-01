@@ -1,0 +1,60 @@
+ .bundle-container {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+.bundle-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 12px;
+  color: #333;
+}
+
+.bundle-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.bundle-img {
+  width: 60px;   /* Adjust size according to your design */
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+.bundle-info {
+  flex: 1;
+}
+
+.bundle-name {
+  font-size: 16px;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.bundle-price {
+  font-size: 14px;
+  color: #777;
+  margin: 4px 0 0 0;
+}
+
+.bundle-add {
+  padding: 6px 12px;
+  background-color: #0077cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.bundle-add:hover {
+  background-color: #005fa3;
+}
